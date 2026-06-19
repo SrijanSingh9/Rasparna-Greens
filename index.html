@@ -8,24 +8,18 @@
     <meta name="author" content="Srijan Singh">
     <title>Rasparna Green | Eco-Luxury Himalayan & Organic Products</title>
 
-    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
 
-    <!-- Google Fonts: Poppins & Playfair Display -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-    <!-- AOS Animation CSS -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
-    <!-- Swiper JS CSS -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
 
-    <!-- Tailwind Config -->
     <script>
         tailwind.config = {
             theme: {
@@ -74,7 +68,7 @@
 
         /* Hero Background with Parallax feel */
         .hero-bg {
-            background-image: linear-gradient(rgba(44, 85, 48, 0.6), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1544634076-a90160ddf44a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-image: linear-gradient(rgba(44, 85, 48, 0.6), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1544634076-a90160ddf44a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
             background-size: cover;
             background-position: center;
             background-attachment: fixed;
@@ -83,68 +77,67 @@
 </head>
 <body class="font-sans bg-light-bg text-gray-800 antialiased overflow-x-hidden">
 
-    <!-- Navigation -->
     <nav class="fixed w-full z-50 glass transition-all duration-300" id="navbar">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-20">
-                <!-- Logo -->
-                <div class="flex-shrink-0 flex items-center gap-3 cursor-pointer" onclick="window.scrollTo(0,0)">
-                    <img class="h-14 w-14 rounded-full border-2 border-forest-green object-cover bg-white" src="image_47b5df.png" alt="Rasparna Green Logo">
-                    <span class="font-serif font-bold text-2xl text-forest-green tracking-wide">Rasparna Green</span>
+            <div class="flex justify-between items-center h-24">
+                <div class="flex-shrink-0 flex items-center gap-4 cursor-pointer group" onclick="window.scrollTo(0,0)">
+                    <img class="h-16 w-16 md:h-20 md:w-20 rounded-full border-4 border-white shadow-lg object-cover bg-white transition-transform duration-300 group-hover:scale-105" src="image_47b5df.png" alt="Rasparna Green Logo">
+                    <span class="font-serif font-extrabold text-2xl md:text-3xl text-forest-green tracking-wide drop-shadow-sm">Rasparna Green</span>
                 </div>
                 
-                <!-- Desktop Menu -->
                 <div class="hidden md:flex space-x-8 items-center">
-                    <a href="#about" class="text-gray-700 hover:text-earthy-green font-medium transition-colors">About</a>
-                    <a href="#products" class="text-gray-700 hover:text-earthy-green font-medium transition-colors">Products</a>
-                    <a href="#sustainability" class="text-gray-700 hover:text-earthy-green font-medium transition-colors">Sustainability</a>
-                    <a href="#reviews" class="text-gray-700 hover:text-earthy-green font-medium transition-colors">Reviews</a>
-                    <a href="#contact" class="text-gray-700 hover:text-earthy-green font-medium transition-colors">Contact</a>
+                    <a href="#about" class="text-gray-800 hover:text-earthy-green font-semibold transition-colors">About</a>
+                    <a href="#products" class="text-gray-800 hover:text-earthy-green font-semibold transition-colors">Products</a>
+                    <a href="#sustainability" class="text-gray-800 hover:text-earthy-green font-semibold transition-colors">Sustainability</a>
+                    <a href="#reviews" class="text-gray-800 hover:text-earthy-green font-semibold transition-colors">Reviews</a>
+                    <a href="#contact" class="text-gray-800 hover:text-earthy-green font-semibold transition-colors">Contact</a>
                     
-                    <a href="https://www.amazon.in/s?k=Rasparna+Green" target="_blank" class="bg-forest-green text-white px-5 py-2 rounded-full hover:bg-earthy-green transition-all shadow-md flex items-center gap-2">
+                    <a href="https://www.amazon.in/s?k=Rasparna+Green" target="_blank" class="bg-forest-green text-white px-6 py-2.5 rounded-full hover:bg-earthy-green transition-all shadow-md flex items-center gap-2 font-medium">
                         <i class="fa-brands fa-amazon"></i> Shop Now
                     </a>
                 </div>
 
-                <!-- Mobile Menu Button -->
                 <div class="md:hidden flex items-center">
-                    <button id="mobile-menu-btn" class="text-forest-green focus:outline-none text-2xl">
+                    <button id="mobile-menu-btn" class="text-forest-green focus:outline-none text-3xl">
                         <i class="fa-solid fa-bars"></i>
                     </button>
                 </div>
             </div>
         </div>
 
-        <!-- Mobile Menu Panel -->
         <div id="mobile-menu" class="hidden md:hidden glass border-t border-gray-200">
             <div class="px-4 pt-2 pb-6 space-y-2">
-                <a href="#about" class="block px-3 py-2 text-gray-700 hover:text-forest-green font-medium">About</a>
-                <a href="#products" class="block px-3 py-2 text-gray-700 hover:text-forest-green font-medium">Products</a>
-                <a href="#sustainability" class="block px-3 py-2 text-gray-700 hover:text-forest-green font-medium">Sustainability</a>
-                <a href="#contact" class="block px-3 py-2 text-gray-700 hover:text-forest-green font-medium">Contact</a>
+                <a href="#about" class="block px-3 py-2 text-gray-800 hover:text-forest-green font-semibold">About</a>
+                <a href="#products" class="block px-3 py-2 text-gray-800 hover:text-forest-green font-semibold">Products</a>
+                <a href="#sustainability" class="block px-3 py-2 text-gray-800 hover:text-forest-green font-semibold">Sustainability</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-800 hover:text-forest-green font-semibold">Contact</a>
                 <a href="https://www.amazon.in/s?k=Rasparna+Green" target="_blank" class="block px-3 py-2 text-forest-green font-bold"><i class="fa-brands fa-amazon mr-1"></i> Amazon Store</a>
             </div>
         </div>
     </nav>
 
-    <!-- Hero Banner -->
     <header class="relative h-screen flex items-center justify-center hero-bg">
         <div class="absolute inset-0 bg-gradient-to-b from-transparent to-light-bg opacity-90"></div>
         
-        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto" data-aos="fade-up" data-aos-duration="1000">
-            <div class="glass p-8 md:p-12 rounded-2xl shadow-2xl">
-                <p class="text-accent-red font-semibold tracking-widest uppercase mb-3 text-sm md:text-base">Dehradun, Uttarakhand</p>
-                <h1 class="text-4xl md:text-6xl font-serif font-bold text-forest-green mb-6 leading-tight">
-                    Pure Himalayan Goodness, <br/> Handcrafted for You.
+        <div class="relative z-10 text-center px-4 max-w-5xl mx-auto w-full" data-aos="fade-up" data-aos-duration="1000">
+            <div class="glass p-8 md:p-14 rounded-2xl shadow-2xl border-t-8 border-earthy-green">
+                <p class="text-accent-red font-bold tracking-widest uppercase mb-2 text-sm md:text-base">Dehradun, Uttarakhand</p>
+                
+                <h1 class="text-5xl md:text-7xl lg:text-8xl font-serif font-extrabold text-forest-green mb-4 leading-none drop-shadow-md">
+                    Rasparna Green
                 </h1>
-                <p class="text-gray-700 text-lg md:text-xl mb-8 font-light">
+                <h2 class="text-xl md:text-3xl font-serif font-semibold text-gray-800 mb-8 leading-tight">
+                    Pure Himalayan Goodness, Handcrafted for You.
+                </h2>
+                
+                <p class="text-gray-700 text-lg md:text-xl mb-10 font-medium max-w-3xl mx-auto">
                     Discover nature's purest Agro, Organic, and Handcrafted products. Sourced directly from pristine mid-altitude terrains for an authentic taste of heritage.
                 </p>
-                <div class="flex flex-col sm:flex-row justify-center gap-4">
-                    <a href="#products" class="bg-forest-green text-white px-8 py-3 rounded-full font-medium hover:bg-earthy-green transition-all shadow-lg text-lg">
+                <div class="flex flex-col sm:flex-row justify-center gap-5">
+                    <a href="#products" class="bg-forest-green text-white px-8 py-3.5 rounded-full font-semibold hover:bg-earthy-green transition-all shadow-lg text-lg">
                         Explore Collection
                     </a>
-                    <a href="https://www.amazon.in/s?k=Rasparna+Green" target="_blank" class="glass text-forest-green px-8 py-3 rounded-full font-medium hover:bg-white transition-all shadow-lg text-lg flex items-center justify-center gap-2">
+                    <a href="https://www.amazon.in/s?k=Rasparna+Green" target="_blank" class="bg-white text-forest-green px-8 py-3.5 rounded-full font-semibold hover:bg-gray-50 transition-all shadow-lg text-lg flex items-center justify-center gap-2 border border-gray-100">
                         <i class="fa-brands fa-amazon text-xl"></i> Available on Amazon
                     </a>
                 </div>
@@ -152,8 +145,7 @@
         </div>
     </header>
 
-    <!-- About Section -->
-    <section id="about" class="py-20 bg-light-bg">
+    <section id="about" class="py-20 bg-light-bg mt-8">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col lg:flex-row items-center gap-12">
                 <div class="lg:w-1/2" data-aos="fade-right">
@@ -175,29 +167,26 @@
                         From traditional sun-drying methods to manual preparation using pink rock salt and cold-pressed oils, every jar we pack is free from synthetic colors, flavors, and preservatives. It's not just food; it's a soulful symphony of authentic Indian spices.
                     </p>
                     <ul class="space-y-4">
-                        <li class="flex items-center gap-3 text-gray-700 font-medium"><i class="fa-solid fa-leaf text-earthy-green text-xl"></i> Preservative-Free & Chemical-Free</li>
-                        <li class="flex items-center gap-3 text-gray-700 font-medium"><i class="fa-solid fa-mountain-sun text-wood-brown text-xl"></i> Sun-Kissed Preservation</li>
-                        <li class="flex items-center gap-3 text-gray-700 font-medium"><i class="fa-solid fa-hands-holding-circle text-earthy-green text-xl"></i> Crafted with Care & Tradition</li>
+                        <li class="flex items-center gap-3 text-gray-800 font-semibold"><i class="fa-solid fa-leaf text-earthy-green text-xl"></i> Preservative-Free & Chemical-Free</li>
+                        <li class="flex items-center gap-3 text-gray-800 font-semibold"><i class="fa-solid fa-mountain-sun text-wood-brown text-xl"></i> Sun-Kissed Preservation</li>
+                        <li class="flex items-center gap-3 text-gray-800 font-semibold"><i class="fa-solid fa-hands-holding-circle text-earthy-green text-xl"></i> Crafted with Care & Tradition</li>
                     </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Featured Products Carousel -->
     <section id="products" class="py-20 bg-wood-cream">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16" data-aos="fade-up">
                 <h2 class="text-sm font-bold text-accent-red tracking-widest uppercase mb-2">Our Offerings</h2>
-                <h3 class="text-3xl md:text-4xl font-serif font-bold text-forest-green">Himalayan Handcrafted Collection</h3>
-                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">Explore our range of premium ayurvedic masalas, organic seasonings, and handcrafted formulations carefully prepared for your wellness.</p>
+                <h3 class="text-3xl md:text-5xl font-serif font-bold text-forest-green">Himalayan Handcrafted Collection</h3>
+                <p class="mt-4 text-gray-600 max-w-2xl mx-auto font-medium">Explore our range of premium ayurvedic masalas, organic seasonings, and handcrafted formulations carefully prepared for your wellness.</p>
             </div>
 
-            <!-- Swiper -->
             <div class="swiper productSwiper pb-12" data-aos="zoom-in" data-aos-delay="100">
                 <div class="swiper-wrapper">
                     
-                    <!-- Product 1 -->
                     <div class="swiper-slide h-auto">
                         <div class="bg-white rounded-2xl shadow-sm hover-lift overflow-hidden border border-gray-100 h-full flex flex-col">
                             <div class="h-64 bg-gray-50 p-4 flex items-center justify-center">
@@ -205,16 +194,15 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <span class="text-xs font-bold text-earthy-green bg-green-50 px-2 py-1 rounded w-max mb-3">Best Seller</span>
-                                <h4 class="font-serif font-bold text-xl text-gray-800 mb-2">Ayurvedic Masala (Healthy Blend)</h4>
+                                <h4 class="font-serif font-bold text-xl text-gray-900 mb-2">Ayurvedic Masala (Healthy Blend)</h4>
                                 <p class="text-gray-500 text-sm mb-4 flex-grow">Authentic healthy spice blend, balancing flavor and wellness effortlessly.</p>
-                                <a href="https://www.amazon.in/Rasparna-Green-Ayurvedic-Masala-Healthy/dp/B0DXCD2Z48/" target="_blank" class="block w-full text-center bg-wood-brown text-white py-2 rounded hover:bg-forest-green transition-colors mt-auto">
+                                <a href="https://www.amazon.in/Rasparna-Green-Ayurvedic-Masala-Healthy/dp/B0DXCD2Z48/" target="_blank" class="block w-full text-center bg-wood-brown text-white py-2.5 rounded-lg font-medium hover:bg-forest-green transition-colors mt-auto">
                                     View on Amazon
                                 </a>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Product 2 -->
                     <div class="swiper-slide h-auto">
                         <div class="bg-white rounded-2xl shadow-sm hover-lift overflow-hidden border border-gray-100 h-full flex flex-col">
                             <div class="h-64 bg-gray-50 p-4 flex items-center justify-center">
@@ -222,16 +210,15 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <span class="text-xs font-bold text-earthy-green bg-green-50 px-2 py-1 rounded w-max mb-3">Organic</span>
-                                <h4 class="font-serif font-bold text-xl text-gray-800 mb-2">Flavored Herbal Seasoning</h4>
+                                <h4 class="font-serif font-bold text-xl text-gray-900 mb-2">Flavored Herbal Seasoning</h4>
                                 <p class="text-gray-500 text-sm mb-4 flex-grow">A perfect harmony of herbs for marinades, salads, and curries.</p>
-                                <a href="https://www.amazon.in/Rasparna-Green-Flavored-Herbal-Seasoning/dp/B0D8V2LRMN/" target="_blank" class="block w-full text-center bg-wood-brown text-white py-2 rounded hover:bg-forest-green transition-colors mt-auto">
+                                <a href="https://www.amazon.in/Rasparna-Green-Flavored-Herbal-Seasoning/dp/B0D8V2LRMN/" target="_blank" class="block w-full text-center bg-wood-brown text-white py-2.5 rounded-lg font-medium hover:bg-forest-green transition-colors mt-auto">
                                     View on Amazon
                                 </a>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Product 3 -->
                     <div class="swiper-slide h-auto">
                         <div class="bg-white rounded-2xl shadow-sm hover-lift overflow-hidden border border-gray-100 h-full flex flex-col">
                             <div class="h-64 bg-gray-50 p-4 flex items-center justify-center">
@@ -239,16 +226,15 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <span class="text-xs font-bold text-earthy-green bg-green-50 px-2 py-1 rounded w-max mb-3">Synthetic-Free</span>
-                                <h4 class="font-serif font-bold text-xl text-gray-800 mb-2">Himalayan Fragrance</h4>
+                                <h4 class="font-serif font-bold text-xl text-gray-900 mb-2">Himalayan Fragrance</h4>
                                 <p class="text-gray-500 text-sm mb-4 flex-grow">Pure, natural aroma capturing the essence of the Himalayan mountains.</p>
-                                <a href="https://www.amazon.in/Rsaparna-Green-Fragrance-Himalayan-synthetic/dp/B0FS6QDS34/" target="_blank" class="block w-full text-center bg-wood-brown text-white py-2 rounded hover:bg-forest-green transition-colors mt-auto">
+                                <a href="https://www.amazon.in/Rsaparna-Green-Fragrance-Himalayan-synthetic/dp/B0FS6QDS34/" target="_blank" class="block w-full text-center bg-wood-brown text-white py-2.5 rounded-lg font-medium hover:bg-forest-green transition-colors mt-auto">
                                     View on Amazon
                                 </a>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Product 4 -->
                     <div class="swiper-slide h-auto">
                         <div class="bg-white rounded-2xl shadow-sm hover-lift overflow-hidden border border-gray-100 h-full flex flex-col">
                             <div class="h-64 bg-gray-50 p-4 flex items-center justify-center">
@@ -256,9 +242,9 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <span class="text-xs font-bold text-earthy-green bg-green-50 px-2 py-1 rounded w-max mb-3">Cholesterol Free</span>
-                                <h4 class="font-serif font-bold text-xl text-gray-800 mb-2">Homemade Chilli Ginger</h4>
+                                <h4 class="font-serif font-bold text-xl text-gray-900 mb-2">Homemade Chilli Ginger</h4>
                                 <p class="text-gray-500 text-sm mb-4 flex-grow">A traditional Pahadi desi blend, carefully sun-dried and crafted.</p>
-                                <a href="https://www.amazon.in/Rasparna-Green-homemade-Chilli-Ginger-Cholesterol/dp/B0DCTRV7YX/" target="_blank" class="block w-full text-center bg-wood-brown text-white py-2 rounded hover:bg-forest-green transition-colors mt-auto">
+                                <a href="https://www.amazon.in/Rasparna-Green-homemade-Chilli-Ginger-Cholesterol/dp/B0DCTRV7YX/" target="_blank" class="block w-full text-center bg-wood-brown text-white py-2.5 rounded-lg font-medium hover:bg-forest-green transition-colors mt-auto">
                                     View on Amazon
                                 </a>
                             </div>
@@ -268,51 +254,45 @@
                 <div class="swiper-pagination mt-8"></div>
             </div>
 
-            <!-- Explore More -->
             <div class="text-center mt-8" data-aos="fade-up">
-                <a href="https://www.amazon.in/s?k=Rasparna+Green" target="_blank" class="inline-flex items-center gap-2 text-forest-green font-bold text-lg hover:text-earthy-green transition-colors border-b-2 border-forest-green pb-1">
+                <a href="https://www.amazon.in/s?k=Rasparna+Green" target="_blank" class="inline-flex items-center gap-2 text-forest-green font-bold text-xl hover:text-earthy-green transition-colors border-b-2 border-forest-green pb-1">
                     Explore the full collection on Amazon <i class="fa-solid fa-arrow-right"></i>
                 </a>
             </div>
         </div>
     </section>
 
-    <!-- Why Choose Us / Sustainability -->
     <section id="sustainability" class="py-20 bg-forest-green text-white relative overflow-hidden">
         <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none" style="background-image: url('https://www.transparenttextures.com/patterns/wood-pattern.png');"></div>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="text-center mb-16" data-aos="fade-up">
                 <h2 class="text-wood-cream font-serif text-3xl md:text-5xl font-bold mb-4">Quality Assurance & Sustainability</h2>
-                <p class="text-gray-300 max-w-2xl mx-auto">We are committed to environmental stewardship, ethical sourcing, and delivering unmatched natural quality.</p>
+                <p class="text-gray-300 max-w-2xl mx-auto text-lg">We are committed to environmental stewardship, ethical sourcing, and delivering unmatched natural quality.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-                <!-- Feature 1 -->
-                <div class="glass-dark p-8 rounded-xl text-center hover-lift" data-aos="fade-up" data-aos-delay="0">
+                <div class="glass-dark p-8 rounded-xl text-center hover-lift border-t-2 border-earthy-green" data-aos="fade-up" data-aos-delay="0">
                     <div class="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl text-wood-cream">
                         <i class="fa-solid fa-leaf"></i>
                     </div>
                     <h4 class="font-serif font-bold text-xl mb-2">Organic Farming</h4>
                     <p class="text-sm text-gray-300">Harvested from pristine terrains avoiding harsh chemical fertilizers.</p>
                 </div>
-                <!-- Feature 2 -->
-                <div class="glass-dark p-8 rounded-xl text-center hover-lift" data-aos="fade-up" data-aos-delay="100">
+                <div class="glass-dark p-8 rounded-xl text-center hover-lift border-t-2 border-wood-brown" data-aos="fade-up" data-aos-delay="100">
                     <div class="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl text-wood-cream">
                         <i class="fa-solid fa-sun"></i>
                     </div>
                     <h4 class="font-serif font-bold text-xl mb-2">Sun-Dried Mastery</h4>
                     <p class="text-sm text-gray-300">A traditional 3-4 week maturation process ensuring natural preservation.</p>
                 </div>
-                <!-- Feature 3 -->
-                <div class="glass-dark p-8 rounded-xl text-center hover-lift" data-aos="fade-up" data-aos-delay="200">
+                <div class="glass-dark p-8 rounded-xl text-center hover-lift border-t-2 border-accent-red" data-aos="fade-up" data-aos-delay="200">
                     <div class="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl text-wood-cream">
                         <i class="fa-solid fa-mortar-pestle"></i>
                     </div>
                     <h4 class="font-serif font-bold text-xl mb-2">Handcrafted Blend</h4>
                     <p class="text-sm text-gray-300">Honoring Indian heritage with manual prep and exotic cold-pressed oils.</p>
                 </div>
-                <!-- Feature 4 -->
-                <div class="glass-dark p-8 rounded-xl text-center hover-lift" data-aos="fade-up" data-aos-delay="300">
+                <div class="glass-dark p-8 rounded-xl text-center hover-lift border-t-2 border-earthy-green" data-aos="fade-up" data-aos-delay="300">
                     <div class="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl text-wood-cream">
                         <i class="fa-solid fa-recycle"></i>
                     </div>
@@ -323,7 +303,6 @@
         </div>
     </section>
 
-    <!-- Reviews Section -->
     <section id="reviews" class="py-20 bg-light-bg">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-12" data-aos="fade-up">
@@ -334,122 +313,115 @@
                     <i class="fa-solid fa-star text-yellow-500 text-2xl"></i>
                     <i class="fa-solid fa-star text-yellow-500 text-2xl"></i>
                 </div>
-                <h3 class="text-3xl md:text-4xl font-serif font-bold text-forest-green">Loved by Customers</h3>
-                <p class="mt-4 text-gray-600">Consistently rated 4.9/5 as the finest Organic Outlet in Dehradun.</p>
+                <h3 class="text-3xl md:text-5xl font-serif font-bold text-forest-green">Loved by Customers</h3>
+                <p class="mt-4 text-gray-600 font-medium text-lg">Consistently rated 4.9/5 as the finest Organic Outlet in Dehradun.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
-                <!-- Mock Review 1 -->
                 <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100" data-aos="fade-up" data-aos-delay="0">
                     <div class="flex items-center gap-4 mb-4">
                         <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center text-earthy-green font-bold text-xl">A</div>
                         <div>
-                            <h5 class="font-bold text-gray-800">Aman S.</h5>
+                            <h5 class="font-bold text-gray-900">Aman S.</h5>
                             <div class="text-yellow-500 text-xs"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
                         </div>
                     </div>
-                    <p class="text-gray-600 text-sm italic">"The authentic taste of the mountains! The herbal seasonings and masalas are fresh, fragrant, and you can tell they don't use artificial fillers. Highly recommend."</p>
+                    <p class="text-gray-700 text-sm italic">"The authentic taste of the mountains! The herbal seasonings and masalas are fresh, fragrant, and you can tell they don't use artificial fillers. Highly recommend."</p>
                 </div>
-                <!-- Mock Review 2 -->
                 <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100" data-aos="fade-up" data-aos-delay="100">
                     <div class="flex items-center gap-4 mb-4">
                         <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 font-bold text-xl">P</div>
                         <div>
-                            <h5 class="font-bold text-gray-800">Priya K.</h5>
+                            <h5 class="font-bold text-gray-900">Priya K.</h5>
                             <div class="text-yellow-500 text-xs"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
                         </div>
                     </div>
-                    <p class="text-gray-600 text-sm italic">"Visited their outlet in Dehradun. Such wonderful hospitality and premium organic products. The sun-dried pickles remind me of my grandmother's recipe."</p>
+                    <p class="text-gray-700 text-sm italic">"Visited their outlet in Dehradun. Such wonderful hospitality and premium organic products. The sun-dried pickles remind me of my grandmother's recipe."</p>
                 </div>
-                <!-- Mock Review 3 -->
                 <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100" data-aos="fade-up" data-aos-delay="200">
                     <div class="flex items-center gap-4 mb-4">
                         <div class="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center text-red-600 font-bold text-xl">R</div>
                         <div>
-                            <h5 class="font-bold text-gray-800">Ravi M.</h5>
+                            <h5 class="font-bold text-gray-900">Ravi M.</h5>
                             <div class="text-yellow-500 text-xs"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
                         </div>
                     </div>
-                    <p class="text-gray-600 text-sm italic">"I order strictly through their Amazon store now. It's rare to find cholesterol-free, purely handmade goods these days. Outstanding quality control!"</p>
+                    <p class="text-gray-700 text-sm italic">"I order strictly through their Amazon store now. It's rare to find cholesterol-free, purely handmade goods these days. Outstanding quality control!"</p>
                 </div>
             </div>
 
             <div class="text-center" data-aos="zoom-in">
-                <a href="https://www.google.com/search?q=Rasparna%20green%20Outlet%20Reviews" target="_blank" class="inline-flex items-center justify-center bg-white border border-gray-300 text-gray-700 px-6 py-3 rounded-full hover:bg-gray-50 transition-colors shadow-sm font-medium gap-2">
-                    <i class="fa-brands fa-google text-blue-500"></i> Read more on Google
+                <a href="https://www.google.com/search?q=Rasparna%20green%20Outlet%20Reviews" target="_blank" class="inline-flex items-center justify-center bg-white border border-gray-300 text-gray-800 px-8 py-3 rounded-full hover:bg-gray-50 transition-colors shadow-sm font-bold gap-2">
+                    <i class="fa-brands fa-google text-blue-500 text-lg"></i> Read more on Google
                 </a>
             </div>
         </div>
     </section>
 
-    <!-- Contact & Location Section -->
     <section id="contact" class="py-20 bg-wood-cream border-t border-gray-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
-                <!-- Form & Details -->
                 <div data-aos="fade-right">
                     <h2 class="text-sm font-bold text-accent-red tracking-widest uppercase mb-2">Get in Touch</h2>
-                    <h3 class="text-3xl md:text-4xl font-serif font-bold text-forest-green mb-8">Visit Us or Say Hello</h3>
+                    <h3 class="text-3xl md:text-5xl font-serif font-bold text-forest-green mb-8">Visit Us or Say Hello</h3>
                     
                     <div class="flex flex-col space-y-6 mb-10">
                         <div class="flex items-start gap-4">
-                            <div class="w-12 h-12 bg-white rounded-full shadow flex items-center justify-center text-earthy-green flex-shrink-0">
+                            <div class="w-12 h-12 bg-white rounded-full shadow flex items-center justify-center text-earthy-green flex-shrink-0 border border-gray-100">
                                 <i class="fa-solid fa-location-dot text-xl"></i>
                             </div>
                             <div>
-                                <h4 class="font-bold text-gray-800">Our Outlet</h4>
+                                <h4 class="font-bold text-gray-900">Our Outlet</h4>
                                 <p class="text-gray-600">Dehradun, Uttarakhand, India</p>
                             </div>
                         </div>
                         
                         <div class="flex items-start gap-4">
-                            <div class="w-12 h-12 bg-green-500 rounded-full shadow flex items-center justify-center text-white flex-shrink-0">
+                            <div class="w-12 h-12 bg-green-500 rounded-full shadow flex items-center justify-center text-white flex-shrink-0 border border-green-400">
                                 <i class="fa-brands fa-whatsapp text-2xl"></i>
                             </div>
                             <div>
-                                <h4 class="font-bold text-gray-800">WhatsApp Us</h4>
-                                <a href="https://wa.me/918279847572" target="_blank" class="text-gray-600 hover:text-green-600 transition">+91 8279847572</a>
+                                <h4 class="font-bold text-gray-900">WhatsApp Us</h4>
+                                <a href="https://wa.me/918279847572" target="_blank" class="text-gray-600 hover:text-green-600 transition font-medium">+91 8279847572</a>
                             </div>
                         </div>
                         
                         <div class="flex items-start gap-4">
-                            <div class="w-12 h-12 bg-pink-500 rounded-full shadow flex items-center justify-center text-white flex-shrink-0">
+                            <div class="w-12 h-12 bg-pink-500 rounded-full shadow flex items-center justify-center text-white flex-shrink-0 border border-pink-400">
                                 <i class="fa-brands fa-instagram text-2xl"></i>
                             </div>
                             <div>
-                                <h4 class="font-bold text-gray-800">Follow Us</h4>
-                                <a href="https://www.instagram.com/rasparna_green/" target="_blank" class="text-gray-600 hover:text-pink-600 transition">@rasparna_green</a>
+                                <h4 class="font-bold text-gray-900">Follow Us</h4>
+                                <a href="https://www.instagram.com/rasparna_green/" target="_blank" class="text-gray-600 hover:text-pink-600 transition font-medium">@rasparna_green</a>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Contact Form (Linked to WhatsApp) -->
-                    <form id="contactForm" class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
-                        <h4 class="font-serif font-bold text-xl mb-4 text-gray-800">Send a Message</h4>
-                        <div class="space-y-4">
+                    <form id="contactForm" class="bg-white p-8 rounded-2xl shadow-md border-t-4 border-earthy-green">
+                        <h4 class="font-serif font-bold text-2xl mb-6 text-gray-900">Send a Message</h4>
+                        <div class="space-y-5">
                             <div>
-                                <input type="text" id="contactName" placeholder="Your Name" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-earthy-green transition" required>
+                                <input type="text" id="contactName" placeholder="Your Name" class="w-full px-4 py-3.5 rounded-lg bg-gray-50 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-earthy-green focus:bg-white transition" required>
                             </div>
                             <div>
-                                <input type="email" id="contactEmail" placeholder="Your Email Address" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-earthy-green transition" required>
+                                <input type="email" id="contactEmail" placeholder="Your Email Address" class="w-full px-4 py-3.5 rounded-lg bg-gray-50 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-earthy-green focus:bg-white transition" required>
                             </div>
                             <div>
-                                <textarea id="contactMessage" rows="4" placeholder="How can we help?" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-earthy-green transition" required></textarea>
+                                <textarea id="contactMessage" rows="4" placeholder="How can we help?" class="w-full px-4 py-3.5 rounded-lg bg-gray-50 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-earthy-green focus:bg-white transition" required></textarea>
                             </div>
-                            <button type="submit" class="w-full bg-forest-green text-white py-3 rounded-lg font-bold hover:bg-earthy-green transition-colors flex justify-center items-center gap-2">
-                                <i class="fa-brands fa-whatsapp text-lg"></i> Send via WhatsApp
+                            <button type="submit" class="w-full bg-forest-green text-white py-4 rounded-lg font-bold text-lg hover:bg-earthy-green transition-colors flex justify-center items-center gap-2 shadow-sm">
+                                <i class="fa-brands fa-whatsapp text-xl"></i> Send via WhatsApp
                             </button>
                         </div>
                     </form>
                 </div>
 
-                <!-- Google Maps -->
-                <div class="rounded-2xl overflow-hidden shadow-lg border border-gray-200 h-[600px]" data-aos="fade-left">
+                <div class="rounded-2xl overflow-hidden shadow-lg border border-gray-200 h-[600px] md:h-auto" data-aos="fade-left">
                     <iframe 
                         src="https://maps.google.com/maps?q=Dehradun,+Uttarakhand&t=&z=13&ie=UTF8&iwloc=&output=embed" 
                         width="100%" 
                         height="100%" 
-                        style="border:0;" 
+                        style="border:0; min-height: 100%;" 
                         allowfullscreen="" 
                         loading="lazy" 
                         referrerpolicy="no-referrer-when-downgrade">
@@ -459,53 +431,48 @@
         </div>
     </section>
 
-    <!-- Footer -->
     <footer class="bg-gray-900 text-gray-300 py-12 border-t-4 border-earthy-green">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8 border-b border-gray-700 pb-8">
-                <!-- Branding -->
                 <div>
-                    <h3 class="font-serif font-bold text-2xl text-white mb-4">Rasparna Green</h3>
-                    <p class="text-sm text-gray-400 mb-4">Bringing pure Himalayan goodness, organic formulations, and authentic handcrafted spices to your home.</p>
+                    <h3 class="font-serif font-bold text-3xl text-white mb-4 drop-shadow-sm">Rasparna Green</h3>
+                    <p class="text-sm text-gray-400 mb-6 leading-relaxed">Bringing pure Himalayan goodness, organic formulations, and authentic handcrafted spices directly to your home.</p>
                     <div class="flex space-x-4">
-                        <a href="https://www.instagram.com/rasparna_green/" target="_blank" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-pink-600 hover:text-white transition-colors">
+                        <a href="https://www.instagram.com/rasparna_green/" target="_blank" class="w-12 h-12 rounded-full bg-gray-800 flex items-center justify-center text-lg hover:bg-pink-600 hover:text-white transition-colors">
                             <i class="fa-brands fa-instagram"></i>
                         </a>
-                        <a href="https://wa.me/918279847572" target="_blank" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-green-500 hover:text-white transition-colors">
+                        <a href="https://wa.me/918279847572" target="_blank" class="w-12 h-12 rounded-full bg-gray-800 flex items-center justify-center text-lg hover:bg-green-500 hover:text-white transition-colors">
                             <i class="fa-brands fa-whatsapp"></i>
                         </a>
-                        <a href="https://www.amazon.in/s?k=Rasparna+Green" target="_blank" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-yellow-500 hover:text-gray-900 transition-colors">
+                        <a href="https://www.amazon.in/s?k=Rasparna+Green" target="_blank" class="w-12 h-12 rounded-full bg-gray-800 flex items-center justify-center text-lg hover:bg-yellow-500 hover:text-gray-900 transition-colors">
                             <i class="fa-brands fa-amazon"></i>
                         </a>
                     </div>
                 </div>
 
-                <!-- Quick Links -->
                 <div>
                     <h4 class="text-white font-bold mb-4 uppercase tracking-wider text-sm">Quick Links</h4>
-                    <ul class="space-y-2 text-sm">
-                        <li><a href="#about" class="hover:text-white transition">About Us</a></li>
-                        <li><a href="#products" class="hover:text-white transition">Our Products</a></li>
-                        <li><a href="#sustainability" class="hover:text-white transition">Quality & Sustainability</a></li>
-                        <li><a href="https://www.google.com/search?q=Rasparna%20green%20Outlet%20Reviews" target="_blank" class="hover:text-white transition">Customer Reviews</a></li>
-                        <li><a href="#contact" class="hover:text-white transition">Contact Us</a></li>
+                    <ul class="space-y-3 text-sm font-medium">
+                        <li><a href="#about" class="hover:text-white transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-gray-600"></i> About Us</a></li>
+                        <li><a href="#products" class="hover:text-white transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-gray-600"></i> Our Products</a></li>
+                        <li><a href="#sustainability" class="hover:text-white transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-gray-600"></i> Quality & Sustainability</a></li>
+                        <li><a href="https://www.google.com/search?q=Rasparna%20green%20Outlet%20Reviews" target="_blank" class="hover:text-white transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-gray-600"></i> Customer Reviews</a></li>
+                        <li><a href="#contact" class="hover:text-white transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-gray-600"></i> Contact Us</a></li>
                     </ul>
                 </div>
 
-                <!-- Shop -->
                 <div>
                     <h4 class="text-white font-bold mb-4 uppercase tracking-wider text-sm">Shop Online</h4>
-                    <p class="text-sm text-gray-400 mb-4">Experience the convenience of having our Himalayan products delivered directly via Amazon India.</p>
-                    <a href="https://www.amazon.in/s?k=Rasparna+Green" target="_blank" class="inline-block bg-transparent border border-gray-500 text-white px-6 py-2 rounded hover:bg-white hover:text-gray-900 transition font-medium">
+                    <p class="text-sm text-gray-400 mb-6 leading-relaxed">Experience the convenience of having our Himalayan products delivered directly via Amazon India.</p>
+                    <a href="https://www.amazon.in/s?k=Rasparna+Green" target="_blank" class="inline-block bg-transparent border-2 border-gray-500 text-white px-6 py-2.5 rounded-lg hover:border-white hover:bg-white hover:text-gray-900 transition font-bold">
                         Explore More on Amazon
                     </a>
                 </div>
             </div>
 
-            <!-- Credits -->
             <div class="flex flex-col md:flex-row justify-between items-center text-sm text-gray-500 space-y-4 md:space-y-0">
-                <p>&copy; 2026 Rasparna Green. All rights reserved.</p>
-                <div class="text-center md:text-right">
+                <p class="font-medium">© 2026 Rasparna Green. All rights reserved.</p>
+                <div class="text-center md:text-right space-y-1">
                     <p>Powered by <a href="https://ninekiwi.com/" target="_blank" class="text-earthy-green hover:text-white transition font-bold">ninekiwi</a></p>
                     <p>Designed by <a href="https://srijansingh9.github.io/SrijanSingh9/" target="_blank" class="text-earthy-green hover:text-white transition font-bold">Srijan Singh</a></p>
                 </div>
@@ -513,16 +480,12 @@
         </div>
     </footer>
 
-    <!-- WhatsApp Floating Action Button -->
-    <a href="https://wa.me/918279847572" target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-2xl hover:bg-green-600 transition-transform hover:scale-110 z-50">
+    <a href="https://wa.me/918279847572" target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center text-4xl shadow-2xl hover:bg-green-600 transition-transform hover:scale-110 z-50 border-2 border-white">
         <i class="fa-brands fa-whatsapp"></i>
     </a>
 
-    <!-- Scripts -->
-    <!-- Swiper JS -->
     <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
     
-    <!-- AOS Animation -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
     <script>
